@@ -1,0 +1,95 @@
+
+
+  .card{
+    width:min(900px,92vw);
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:20px;
+    box-shadow:0 10px 24px rgba(0,0,0,.06);
+    overflow:hidden;
+  }
+
+  .card__title{
+    margin:0;
+    padding:18px 22px;
+    font-size:1.5rem;
+    font-weight:800;
+    letter-spacing:.2px;
+    border-bottom:1px solid var(--border);
+  }
+
+  .card__body{
+    display:flex;
+    gap:20px;
+    padding:20px 22px 22px;
+  }
+
+  /* Columna izquierda (imagen) */
+  .card__media{
+    flex:0 0 320px;
+    border-radius:14px;
+    overflow:hidden;
+    border:1px solid var(--border);
+    background:#fafafa;
+    align-self:flex-start;
+  }
+
+  .card__media img{
+    display:block;
+    width:100%;
+    height:100%;
+    aspect-ratio:4/3;
+    object-fit:cover;
+  }
+
+  /* Columna derecha (texto) */
+  .card__content{
+    flex:1 1 auto;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .subtitulo{
+    font-size:1.05rem;
+    font-weight:700;
+  }
+
+  .descripcion{
+    line-height:1.65;
+    color:var(--muted);
+    text-wrap:pretty;
+  }
+
+  .divider{
+    height:1px;
+    width:100%;
+    background:var(--border);
+    margin:6px 0;
+  }
+
+  .precio-row{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    justify-content:space-between;
+  }
+
+  .precio-row .etiqueta{
+    font-weight:700;
+    font-size:1.05rem;
+  }
+
+  .precio-row .monto{
+    font-weight:800;
+    font-size:1.35rem;
+    color:var(--accent);
+    letter-spacing:.2px;
+    white-space:nowrap;
+  }
+
+  /* Responsivo */
+  @media (max-width:720px){
+    .card__body{flex-direction:column}
+    .card__media{flex-basis:auto}
+  }
